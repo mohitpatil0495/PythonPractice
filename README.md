@@ -4,5 +4,3 @@
 Today dive into the data analysis libraries <br>
 Explore the data with pandas library <br>
 Move to the python Libraries  <br>
-
-clen data using padas lib in python 3x
